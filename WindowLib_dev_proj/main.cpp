@@ -70,9 +70,8 @@ int main(int argc, const char **argv) {
                     Button *btn = GetControlForParentResize(Button, ptr);
                     GetMiscForParentResize(ptr);
 
-                    std::unique_ptr<char[]> btn_text(btn->GetWndText(64));
 
-                    if (strcmp(btn_text.get(), "би 2") != 0)
+                    if (btn->GetWndText(64) != "би 2")
                     {
                         btn->SetWndText(std::to_string(new_parent_wnd_size.first).c_str());
                     }
@@ -192,9 +191,7 @@ int main(int argc, const char **argv) {
 
             ComboBox *cmb_bx = GetControl(ComboBox, ptr);
 
-            std::unique_ptr<char[]> str(cmb_bx->GetItem());
-
-            std::cout << cmb_bx->GetItemId() << " |----| " << str.get() << '\n';
+            std::cout << cmb_bx->GetItemId() << " |----| " << cmb_bx->GetItem() << '\n';
         });
 
         cmb_bx.AddCallback("ParentResizeCallback", [](void *ptr) {
@@ -229,9 +226,7 @@ int main(int argc, const char **argv) {
             {
                 Edit *edit = GetControl(Edit, ptr);
 
-                std::unique_ptr<char[]> str(edit->GetWndText(64));
-
-                std::cout << str << '\n';
+                std::cout << edit->GetWndText(64) << '\n';
             }
             catch (const std::string &/*error*/)
             {
@@ -329,14 +324,7 @@ int main(int argc, const char **argv) {
     }
     catch (const std::string &error)
     {
-        int str_size = (int)error.length() + 1;
-        wchar_t *w_error = new wchar_t[str_size] { 0 };
-        MultiByteToWideChar(CP_UTF8, 0, error.c_str(), str_size, w_error, str_size);
-
-        MessageBoxW(NULL, w_error, L"Error", MB_OK);
-
-        delete[] w_error;
-        w_error = nullptr;
+        MessageBoxW(NULL, utf8_to_utf16(error.c_str()).get(), L"Error", MB_OK);
     }
 
     // Run message loop

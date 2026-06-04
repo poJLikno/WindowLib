@@ -24,14 +24,9 @@ public:
     /* Number of symbols (wide char) without null ending */
     int GetItemLength();
 
-    /* Need free after use (delete[] ...) */
-    char *GetItem(int &bytes_were_written);
+    std::string GetItem(int *bytes_were_written = nullptr);
 
-    /* Need free after use (delete[] ...) */
-    char *GetItem();
-
-    /* Need free after use (delete[] ...) */
-    char *GetOldItem(const int &max_symbols_count);
+    std::string GetOldItem(int max_symbols_count);
 };
 
 #endif /* WINDOWLIB_COMBO_BOX_H_ */

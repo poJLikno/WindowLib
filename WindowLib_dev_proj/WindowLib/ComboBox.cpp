@@ -43,29 +43,20 @@ int ComboBox::GetItemLength()
     return (int)SendMsg(CB_GETLBTEXTLEN, (WPARAM)GetItemId(), NULL);
 }
 
-/* Need free after use (delete[] ...) */
-char *ComboBox::GetItem(int &bytes_were_written)
+std::string ComboBox::GetItem(int *bytes_were_written)
 {
     std::unique_ptr<wchar_t[]> w_buffer = std::make_unique<wchar_t[]>(GetItemLength() + 1);
 
     SendMsg(CB_GETLBTEXT, (WPARAM)GetItemId(), (LPARAM)w_buffer.get());
 
-    return utf16_to_utf8(w_buffer.get(), bytes_were_written);
+    return utf16_to_utf8(w_buffer.get(), bytes_were_written).get();
 }
 
-/* Need free after use (delete[] ...) */
-char *ComboBox::GetItem()
-{
-    int tmp = 0;
-    return GetItem(tmp);
-}
-
-/* Need free after use (delete[] ...) */
-char *ComboBox::GetOldItem(const int &max_symbols_count/* include null-symbol */)
+std::string ComboBox::GetOldItem(int max_symbols_count/* include null-symbol */)
 {
     std::unique_ptr<wchar_t[]> w_buffer = std::make_unique<wchar_t[]>(max_symbols_count);
 
     GetWindowTextW(_hwnd, w_buffer.get(), max_symbols_count);
 
-    return utf16_to_utf8(w_buffer.get());
+    return utf16_to_utf8(w_buffer.get()).get();
 }

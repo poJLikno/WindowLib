@@ -36,8 +36,7 @@ void WndBase::SetInputState(const bool &flag)
     EnableWindow(_hwnd, _input_state);
 }
 
-/* Need free after use (delete[] ...); max_symbols_count include null-symbol */
-char *WndBase::GetWndText(const int &max_symbols_count)
+std::string WndBase::GetWndText(int max_symbols_count)
 {
     std::unique_ptr<wchar_t[]> w_buffer = std::make_unique<wchar_t[]>(max_symbols_count);
 
@@ -51,7 +50,7 @@ char *WndBase::GetWndText(const int &max_symbols_count)
         }
     }
     
-    return utf16_to_utf8(w_buffer.get());
+    return utf16_to_utf8(w_buffer.get()).get();
 }
 
 void WndBase::SetWndText(const char *text)
