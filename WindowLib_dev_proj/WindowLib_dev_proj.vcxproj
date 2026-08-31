@@ -18,6 +18,64 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="WindowLib\Application\Application.cpp" />
+    <ClCompile Include="WindowLib\Basics\EventHandler.cpp" />
+    <ClCompile Include="WindowLib\Basics\Handle.cpp" />
+    <ClCompile Include="WindowLib\Basics\WndBase.cpp" />
+    <ClCompile Include="WindowLib\DPIAwareness\DPIAwareness.cpp" />
+    <ClCompile Include="WindowLib\Graphics\Image\Image.cpp" />
+    <ClCompile Include="WindowLib\Logger\Logger.cpp" />
+    <ClCompile Include="WindowLib\Menu\Menu.cpp" />
+    <ClCompile Include="WindowLib\MsgBox\MsgBox.cpp" />
+    <ClCompile Include="WindowLib\StandardFont\StandardFont.cpp" />
+    <ClCompile Include="WindowLib\ThisComponent\ThisComponent.cpp" />
+    <ClCompile Include="WindowLib\Utils\TextUtils\TextUtils.cpp" />
+    <ClCompile Include="WindowLib\Widgets\Button\Button.cpp" />
+    <ClCompile Include="WindowLib\Widgets\ComboBox\ComboBox.cpp" />
+    <ClCompile Include="WindowLib\Widgets\ImageBox\ImageBox.cpp" />
+    <ClCompile Include="WindowLib\Widgets\Label\Label.cpp" />
+    <ClCompile Include="WindowLib\Widgets\LineEdit\LineEdit.cpp" />
+    <ClCompile Include="WindowLib\Widgets\Widget.cpp" />
+    <ClCompile Include="WindowLib\Window\Window.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="WindowLib\Application\Application.h" />
+    <ClInclude Include="WindowLib\Basics\Basics.h" />
+    <ClInclude Include="WindowLib\Basics\EventHandler.h" />
+    <ClInclude Include="WindowLib\Basics\Handle.h" />
+    <ClInclude Include="WindowLib\Basics\MenuBase.h" />
+    <ClInclude Include="WindowLib\Basics\StorageTrait.h" />
+    <ClInclude Include="WindowLib\Basics\WndBase.h" />
+    <ClInclude Include="WindowLib\DPIAwareness\DPIAwareness.h" />
+    <ClInclude Include="WindowLib\Graphics\Image\Image.h" />
+    <ClInclude Include="WindowLib\Logger\Logger.h" />
+    <ClInclude Include="WindowLib\Menu\Menu.h" />
+    <ClInclude Include="WindowLib\MsgBox\MsgBox.h" />
+    <ClInclude Include="WindowLib\StandardFont\StandardFont.h" />
+    <ClInclude Include="WindowLib\ThisComponent\ThisComponent.h" />
+    <ClInclude Include="WindowLib\Utils\FastPIMPL.h" />
+    <ClInclude Include="WindowLib\Utils\ScopeGuard.h" />
+    <ClInclude Include="WindowLib\Utils\TextUtils\TextUtils.h" />
+    <ClInclude Include="WindowLib\Widgets\Button\Button.h" />
+    <ClInclude Include="WindowLib\Widgets\ComboBox\ComboBox.h" />
+    <ClInclude Include="WindowLib\Widgets\ImageBox\ImageBox.h" />
+    <ClInclude Include="WindowLib\Widgets\Label\Label.h" />
+    <ClInclude Include="WindowLib\Widgets\LineEdit\LineEdit.h" />
+    <ClInclude Include="WindowLib\Widgets\Widget.h" />
+    <ClInclude Include="WindowLib\WindowLib.h" />
+    <ClInclude Include="WindowLib\Window\Window.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="WindowLib_dev_proj.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="test_icon.ico" />
+    <Image Include="test_icon_2.ico" />
+    <Image Include="test_icon_3.ico" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
@@ -44,6 +102,7 @@
     <UseDebugLibraries>true</UseDebugLibraries>
     <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
+    <EnableASAN>true</EnableASAN>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
@@ -76,7 +135,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard>stdcpp23</LanguageStandard>
       <LanguageStandard_C>stdc17</LanguageStandard_C>
     </ClCompile>
     <Link>
@@ -92,7 +151,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard>stdcpp23</LanguageStandard>
       <LanguageStandard_C>stdc17</LanguageStandard_C>
     </ClCompile>
     <Link>
@@ -108,7 +167,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard>stdcpp23</LanguageStandard>
       <LanguageStandard_C>stdc17</LanguageStandard_C>
     </ClCompile>
     <Link>
@@ -124,7 +183,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard>stdcpp23</LanguageStandard>
       <LanguageStandard_C>stdc17</LanguageStandard_C>
     </ClCompile>
     <Link>
@@ -134,38 +193,6 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <ClCompile Include="main.cpp" />
-    <ClCompile Include="WindowLib\Button.cpp" />
-    <ClCompile Include="WindowLib\CheckBox.cpp" />
-    <ClCompile Include="WindowLib\ComboBox.cpp" />
-    <ClCompile Include="WindowLib\DefWndProc.cpp" />
-    <ClCompile Include="WindowLib\Edit.cpp" />
-    <ClCompile Include="WindowLib\Label.cpp" />
-    <ClCompile Include="WindowLib\MenuBase.cpp" />
-    <ClCompile Include="WindowLib\MenuPoint.cpp" />
-    <ClCompile Include="WindowLib\NormalFont.cpp" />
-    <ClCompile Include="WindowLib\RadioButton.cpp" />
-    <ClCompile Include="WindowLib\Window.cpp" />
-    <ClCompile Include="WindowLib\WndBase.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="WindowLib\Button.h" />
-    <ClInclude Include="WindowLib\CheckBox.h" />
-    <ClInclude Include="WindowLib\ComboBox.h" />
-    <ClInclude Include="WindowLib\Edit.h" />
-    <ClInclude Include="WindowLib\Label.h" />
-    <ClInclude Include="WindowLib\Menu.h" />
-    <ClInclude Include="WindowLib\MenuBase.h" />
-    <ClInclude Include="WindowLib\MenuPoint.h" />
-    <ClInclude Include="WindowLib\NormalFont.h" />
-    <ClInclude Include="WindowLib\RadioButton.h" />
-    <ClInclude Include="WindowLib\TextUtils.h" />
-    <ClInclude Include="WindowLib\Window.h" />
-    <ClInclude Include="WindowLib\WndBase.h" />
-    <ClInclude Include="WindowLib\CallbackManager.h" />
-    <ClInclude Include="WindowLib\WndList.h" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

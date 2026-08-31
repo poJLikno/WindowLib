@@ -15,91 +15,161 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="WindowLib\WndBase.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\Window.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\Button.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\ComboBox.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\Label.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\NormalFont.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\MenuPoint.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\MenuBase.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\Edit.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\RadioButton.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\CheckBox.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="WindowLib\DefWndProc.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Window\Window.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Utils\TextUtils\TextUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Application\Application.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Logger\Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\MsgBox\MsgBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Basics\Handle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Menu\Menu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Basics\EventHandler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Basics\WndBase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Widgets\Button\Button.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Widgets\Widget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Widgets\Label\Label.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Widgets\LineEdit\LineEdit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Widgets\ComboBox\ComboBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\StandardFont\StandardFont.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\DPIAwareness\DPIAwareness.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\ThisComponent\ThisComponent.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Graphics\Image\Image.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowLib\Widgets\ImageBox\ImageBox.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="WindowLib\WndBase.h">
+    <ClInclude Include="WindowLib\Window\Window.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\Window.h">
+    <ClInclude Include="WindowLib\WindowLib.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\CallbackManager.h">
+    <ClInclude Include="WindowLib\Utils\FastPIMPL.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\Button.h">
+    <ClInclude Include="WindowLib\Utils\ScopeGuard.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\WndList.h">
+    <ClInclude Include="WindowLib\Utils\TextUtils\TextUtils.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\ComboBox.h">
+    <ClInclude Include="WindowLib\Application\Application.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\Label.h">
+    <ClInclude Include="WindowLib\Logger\Logger.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\NormalFont.h">
+    <ClInclude Include="WindowLib\MsgBox\MsgBox.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\Menu.h">
+    <ClInclude Include="WindowLib\Basics\EventHandler.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\MenuBase.h">
+    <ClInclude Include="WindowLib\Basics\Handle.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\MenuPoint.h">
+    <ClInclude Include="WindowLib\Menu\Menu.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\Edit.h">
+    <ClInclude Include="WindowLib\Basics\Basics.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\RadioButton.h">
+    <ClInclude Include="WindowLib\Widgets\Button\Button.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\CheckBox.h">
+    <ClInclude Include="WindowLib\Widgets\Widget.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="WindowLib\TextUtils.h">
+    <ClInclude Include="WindowLib\Basics\WndBase.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="WindowLib\Basics\MenuBase.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\Basics\StorageTrait.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\Widgets\Label\Label.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\Widgets\LineEdit\LineEdit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\Widgets\ComboBox\ComboBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\StandardFont\StandardFont.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\DPIAwareness\DPIAwareness.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\ThisComponent\ThisComponent.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\Graphics\Image\Image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowLib\Widgets\ImageBox\ImageBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="WindowLib_dev_proj.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="test_icon.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="test_icon_2.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="test_icon_3.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
   </ItemGroup>
 </Project>

@@ -32,7 +32,6 @@ public:
     virtual bool GetInputState() const final;
     virtual void SetInputState(const bool &flag) final;
 
-    /* Need free after use (delete[] ...); max_symbols_count include null-symbol */
     virtual std::string GetWndText(int max_symbols_count) final;
     virtual void SetWndText(const char *label) final;
 
